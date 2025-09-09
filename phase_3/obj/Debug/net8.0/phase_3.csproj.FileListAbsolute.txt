@@ -1,0 +1,14 @@
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\bin\Debug\net8.0\phase_3.exe
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\bin\Debug\net8.0\phase_3.deps.json
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\bin\Debug\net8.0\phase_3.runtimeconfig.json
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\bin\Debug\net8.0\phase_3.dll
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\bin\Debug\net8.0\phase_3.pdb
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\obj\Debug\net8.0\phase_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\obj\Debug\net8.0\phase_3.AssemblyInfoInputs.cache
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\obj\Debug\net8.0\phase_3.AssemblyInfo.cs
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\obj\Debug\net8.0\phase_3.csproj.CoreCompileInputs.cache
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\obj\Debug\net8.0\phase_3.dll
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\obj\Debug\net8.0\refint\phase_3.dll
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\obj\Debug\net8.0\phase_3.pdb
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\obj\Debug\net8.0\phase_3.genruntimeconfig.cache
+C:\Users\Arian\Downloads\Telegram Desktop\algorithm_project\phase_3\obj\Debug\net8.0\ref\phase_3.dll
